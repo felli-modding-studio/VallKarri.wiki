@@ -23,3 +23,9 @@ valk_hand_buff = {
 ```
 
 If it's higher than that, use the function `vallkarri.add_hand_buff(key, title, colour, scoring_func)`; `key` is your enhancement's key (with prefixes), and the other stuff is the same.
+
+### Planetoids
+Vall-Karri automatically generates Unnamed Planetoids for cross-mod hands, but if you want to define your own, there's a Lovely patch target in `Items/Consumables/planetoids.lua`; the definition format is like so:
+```lua
+{ atlas = "modprefix_atlasname", pos = { x = number, y = number }, hand = "modprefix_handkey", name = "Planetoid Name", dep = { "YourModId" } },
+```
