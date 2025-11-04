@@ -11,7 +11,7 @@ If your mod priority is lower than VallKarri's (99999), give your enhancement a 
 valk_hand_buff = {
     title = "string", --Name of your hand buff
     colour = some_colour_table, --You can pull these from G.C like with description text, or use HEX("some hex value") to pick an arbitrary one
-    -- scoring_func will be run after the final scoring step; treat it like a contextless calculate() with all the returns and such
+    -- scoring_func will be run right during the final scoring step; treat it like a contextless calculate() with all the returns and such
     -- Its only parameter is the buff power; it's usually 1 but increases with extra cards beyond the requirement
     -- It must return a table with at least one item; if your buff doesn't want to do that for some reason give it a dummy item
     scoring_func = function (power)
