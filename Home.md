@@ -5,7 +5,7 @@ For now we're just going to put together a slapdash list of misc info.
 ## How to do cross-mod things
 
 ### Hand buffs
-If your mod priority is lower than VallKarri's (99999), give your enhancement a `valk_hand_buff` table with the following contents:
+Option 1, give your enhancement a `valk_hand_buff` table with the following contents:
 
 ```lua
 valk_hand_buff = {
@@ -22,7 +22,7 @@ valk_hand_buff = {
 },
 ```
 
-If it's higher than that, use the function `vallkarri.add_hand_buff(key, title, colour, scoring_func)`; `key` is your enhancement's key (with prefixes), and the other stuff is the same.
+Option 2 only works if your mod's priority is higher than Vall-Karri's (99999) or you use some other method to run code after other mods are loaded: use the function `vallkarri.add_hand_buff(key, title, colour, scoring_func)`; `key` is your enhancement's key (with prefixes), and the other stuff is the same.
 
 ### Planetoids
 Vall-Karri automatically generates Unnamed Planetoids for cross-mod hands, but if you want to define your own, there's a Lovely patch target in `Items/Consumables/planetoids.lua`; the definition format is like so:
